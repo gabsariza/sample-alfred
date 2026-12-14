@@ -1,0 +1,11 @@
+{
+  "name": "sample-alfred",
+  "version": "0.1.0-dev",
+  "description": "Sample project demonstrating Git Flow",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
